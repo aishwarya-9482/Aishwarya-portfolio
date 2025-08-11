@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aishwarya — Cybersecurity & Software Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-grid">
+      <div class="hero">
+        <img class="profile" src="assets/profile.jpg" alt="Aishwarya profile photo">
+        <div class="hero-text">
+          <h1>Aishwarya</h1>
+          <p class="muted">Final-year B.Tech Computer Science — Cybersecurity</p>
+          <p class="contact">
+            Bengaluru, India • <a href="mailto:aishwarya.hiremath334@gmail.com">aishwarya.hiremath334@gmail.com</a> • +91-77605 37762
+          </p>
+          <p><a class="btn" href="Aishwarya_Resume.pdf" download>Download Resume (PDF)</a></p>
+        </div>
+      </div>
+
+      <nav class="quick-links">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="card">
+      <h2>Summary</h2>
+      <p>Final-year B.Tech Computer Science student specializing in cybersecurity with experience in secure software development, encryption methods, and network analysis. Skilled in Python, Linux, SQL, and AWS. Completed projects in secure file storage, IoT monitoring, and phishing detection using machine learning.</p>
+    </section>
+
+    <section id="projects" class="card">
+      <h2>Projects</h2>
+      <div class="project-list">
+        <article>
+          <h3>Secure File Storage — (Python, Flask, AES-256)</h3>
+          <ul>
+            <li>Built file storage system with AES-256 encryption and role-based access control.</li>
+            <li>SHA-256 hashing for integrity, session-based authentication, deployed on cloud with 99.9% uptime.</li>
+          </ul>
+        </article>
+
+        <article>
+          <h3>Station Monitoring System — (IoT, Python, MQTT)</h3>
+          <ul>
+            <li>Designed monitoring system using DHT22 sensors and Raspberry Pi; 95% sensor accuracy.</li>
+            <li>MQTT for data transmission and a cloud dashboard for real-time access.</li>
+          </ul>
+        </article>
+
+        <article>
+          <h3>Phishing URL Detection — (Python, ML)</h3>
+          <ul>
+            <li>Phishing detection model achieving 96% accuracy using Random Forest & Logistic Regression.</li>
+            <li>Feature extraction from 10,000+ URLs and deployed lightweight model for real-time checks.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="card">
+      <h2>Work Experience</h2>
+      <h3>Intern — InternPay (Apr 2025 – May 2025)</h3>
+      <ul>
+        <li>Developed Python automation scripts reducing manual processing time by 30%.</li>
+        <li>Integrated authentication modules to improve login security and reduced unauthorized access by 20%.</li>
+        <li>Conducted security review of 1,200+ lines of code and fixed identified vulnerabilities.</li>
+      </ul>
+    </section>
+
+    <section id="skills" class="card two-col">
+      <div>
+        <h2>Technical Skills</h2>
+        <ul>
+          <li>Programming: Python, C, C++</li>
+          <li>Web: HTML, CSS</li>
+          <li>Databases: SQL, MySQL, MongoDB</li>
+          <li>Cloud & OS: AWS, Ubuntu</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Tools & Networking</h2>
+        <ul>
+          <li>Wireshark, Cisco Packet Tracer</li>
+          <li>Git & GitHub</li>
+          <li>Android Studio, Microsoft 365</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="education" class="card">
+      <h2>Education</h2>
+      <p><strong>B.Tech, Computer Science</strong> — Garden City University, Bangalore. CGPA: 7.64</p>
+      <p><strong>PUC</strong> — EXCELLENT Science PU College, Vijayapura — 84.84%</p>
+      <p><strong>SSLC</strong> — Adarsha Vidyalaya (R.M.S.A), Kalaburagi — 86.4%</p>
+    </section>
+
+    <section id="certifications" class="card">
+      <h2>Certifications</h2>
+      <ul>
+        <li>PCAP: Programming Essentials in Python - Cisco Networking Academy</li>
+        <li>Network Support and Security - Cisco Networking Academy</li>
+        <li>Cyber Security Essentials (20 hrs) - Cisco Networking Academy</li>
+        <li>Effective Communications: Writing, Design, and Presentation - Coursera</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <p>If you'd like to see code samples or discuss opportunities, email me at <a href="mailto:aishwarya.hiremath334@gmail.com">aishwarya.hiremath334@gmail.com</a>.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Aishwarya — Built with care • Bengaluru</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
